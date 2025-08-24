@@ -14,7 +14,7 @@ I am a postdoctoral researcher at the Max Planck Institute for Solar System Rese
 - Stellar magnetic activity and superflares
 - Solar–stellar connections
 - Data processing pipelines for space missions
-- Radiative transfer and stellar-atmosphere modeling
+- Radiative transfer and stellar-atmosphere modeling using MURaM
 
 ## Selected Publications
 - Vasilyev, V., et al. (2025). *Spectra of Magnetically Active Features on TRAPPIST-1*. **ApJL**, 123, L45. [https://doi.org/10.3847/2041-8213/adf841](https://doi.org/10.3847/2041-8213/adf841)  
@@ -25,8 +25,5 @@ I am a postdoctoral researcher at the Max Planck Institute for Solar System Rese
 - 🔭 **Flare Detection Pipeline** — PSF-based localization of stellar flares.  
 - 🌌 **JWST TRAPPIST-1 Flare Analysis** — First direct measurement of a magnetic feature spectrum on an M dwarf.  
 - 💻 **Granulation Modeling** — MHD simulations (MURaM, CO5BOLD) for line formation and RV noise.
-
-## CV
-- 📄 [Download CV (PDF)](cv.pdf)
 
 <small>Last updated: August 2025</small>
